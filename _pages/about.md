@@ -38,6 +38,6 @@ My research asks what it takes for foundation models to be reliable once they ac
 
 Previously, I received my B.E. in Geodesy and Geomatics Engineering from Wuhan University, advised by [**Prof. Zhenzhong Chen**](https://zhenzhong-chen.github.io/), and was a visiting student at UC Berkeley's SKY Lab, where I worked with [**Prof. Joseph E. Gonzalez**](https://people.eecs.berkeley.edu/~jegonzal/) and [**Tianjun Zhang**](https://tianjunz.github.io/) on vision-language assistants for reading figures in research papers.
 
-[Curriculum Vitae]({{ '/files/Shuying_Cao_CV.pdf' | relative_url }}) · [Google Scholar](https://scholar.google.com/citations?user=36r5lAkAAAAJ&hl=en) · [GitHub](https://github.com/CCCCsy7) · [LinkedIn](https://www.linkedin.com/in/shuying-cao-0ab112234)
+[Google Scholar](https://scholar.google.com/citations?user=36r5lAkAAAAJ&hl=en) · [GitHub](https://github.com/CCCCsy7) · [LinkedIn](https://www.linkedin.com/in/shuying-cao-0ab112234)
 
 {% include home_sections.liquid %}

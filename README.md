@@ -15,7 +15,6 @@
 | 新闻 | `_news/` |
 | 博客 | `_posts/YYYY-MM-DD-title.md` |
 | 网页版 CV | `_data/cv.yml` |
-| PDF CV | `files/Shuying_Cao_CV.pdf` |
 | 社交链接 | `_data/socials.yml` |
 | 姓名、网址及主题功能 | `_config.yml` |
 
