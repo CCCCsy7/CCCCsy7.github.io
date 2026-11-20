@@ -7,4 +7,4 @@ inline: true
 related_posts: false
 ---
 
-Joined Agents' Last Exam v2 at Berkeley AI Research as a core contributor on the science track.
+Joined Agents' Last Exam v2 at Berkeley AI Research as a contributor on the science track.
